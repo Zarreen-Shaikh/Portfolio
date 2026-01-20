@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaikh Zarreen | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">Shaikh Zarreen</div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div class="hero-content">
+          <h1 data-aos="fade-down">Innovate. Create. Solve.</h1>
+          <p data-aos="fade-up" data-aos-delay="200">
+            I'm a computer engineering student passionate about building elegant
+            solutions to complex problems.
+          </p>
+          <a
+            href="General Resume (1).pdf"
+            class="btn"
+            data-aos="fade-up"
+            data-aos-delay="400"
+            download
+            >Download My Resume</a
+          >
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 data-aos="fade-up">About Me</h2>
+        <div class="about-container" data-aos="fade-up" data-aos-delay="200">
+          <div class="about-image">
+            <img src="Profile photo Zarreen.jpg" alt="Shaikh Zarreen" />
+          </div>
+          <div class="about-text">
+            <p>
+              Hello! I'm a final-year Computer Engineering student with a love
+              for technology that is both functional and beautiful. My studies
+              have given me a strong foundation in software development
+              principles, data structures, and algorithms.
+            </p>
+            <p>
+              I believe great technology should feel intuitive and empowering.
+              I'm driven to not only solve technical challenges but also to
+              craft experiences that are clean, efficient, and user-friendly.
+              I'm eager to bring this mindset to a forward-thinking team.
+            </p>
+            <h4>Key Skills:</h4>
+            <ul class="key-skills">
+              <li>Java</li>
+              <li>Data Structures & Algorithms</li>
+              <li>SQL</li>
+              <li>Python</li>
+              <li>C</li>
+              <li>OOPs</li>
+              <li>CS-Fundamentals</li>
+              <li>Problem Solving</li>
+              <li>Front End Developer</li>
+              <li>Web Development (HTML, CSS, JS)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 data-aos="fade-up">My Work</h2>
+        <div class="projects-container">
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>Smart Expense Splitter</h3>
+            
+            <div class="tech-stack">
+                <span class="tech-badge">Core Java</span>
+                <span class="tech-badge">Java Serialization</span>
+                <span class="tech-badge">OOPs</span>
+                <span class="tech-badge">Collections Framework</span>
+            </div>
+
+            <p>
+              A command-line utility built in Core Java to simplify splitting
+              bills for multiple groups, such as trips or roommates. It features
+              an optimized algorithm to automatically calculate the simplest
+              repayment plan and uses Java Serialization for lightweight data
+              persistence, all managed through an intuitive CLI.
+            </p>
+            <a
+              href="https://github.com/Zarreen-Shaikh/Java-expense-manager"
+              class="project-link"
+              >View Project &rarr;</a
+            >
+          </div>
+
+          <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <h3>Lumina - Focus Dashboard</h3>
+
+            <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3 Glassmorphism</span>
+                <span class="tech-badge">Vanilla JS</span>
+                <span class="tech-badge">LocalStorage API</span>
+            </div>
+
+            <p>
+              A visually engaging productivity application designed with a modern "Soft UI" aesthetic.
+              It features a user-configurable countdown timer and a persistent task
+              tracker that retains data across sessions. Built entirely with
+              Vanilla JavaScript to demonstrate efficient DOM manipulation,
+              state management, and responsive design principles without relying
+              on external frameworks.
+            </p>
+            <a
+              href="https://github.com/Zarreen-Shaikh/Lumina-Dashboard"
+              class="project-link"
+              >View Project &rarr;</a
+            >
+          </div>
+
+          <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+            <h3>DevProfile Dashboard</h3>
+
+            <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3 Flexbox/Grid</span>
+                <span class="tech-badge">JavaScript ES6+</span>
+                <span class="tech-badge">GitHub API</span>
+            </div>
+
+            <p>
+              Developed a search engine to retrieve and display GitHub user statistics and
+              repository data using asynchronous API integration. Implemented a
+              responsive, dark-themed interface. Engineered logic to handle edge cases 
+              (e.g., 404 errors, null data fields) to ensure a seamless user experience.
+            </p>
+            <a href="https://github.com/Zarreen-Shaikh/DevProfile" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="footer-content" data-aos="fade-up">
+        <h2>Let's Connect</h2>
+        <p>
+          I'm excited to explore new opportunities and collaborate on
+          interesting projects. <br />
+          Feel free to reach out.
+        </p>
+        <a href="mailto:zarreenshaikh1212@gmail.com" class="btn"
+          >Get in Touch</a
+        >
+        <div class="social-links">
+          <a href="https://github.com/Zarreen-Shaikh" target="_blank">GitHub</a>
+          <span>&bull;</span>
+          <a
+            href="https://linkedin.com/in/zarreen-shaikh-751800290"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
